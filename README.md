@@ -12,6 +12,8 @@
   <img alt="Model Context Protocol" src="https://img.shields.io/badge/MCP-server-ff8cc6">
 </p>
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gitdakky-twin-me-up-673ccb3c/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gitdakky-twin-me-up-673ccb3c)
+
 <p align="center">
   <b>Teach it once. Every agent you use works the way you would, and asks before it acts.</b>
 </p>
